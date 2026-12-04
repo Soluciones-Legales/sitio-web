@@ -1,4 +1,4 @@
-// netlify/functions/chat.js
+ // netlify/functions/chat.js
 
 export default async (req, context) => {
   // Solo permitir peticiones POST
